@@ -138,4 +138,4 @@ Tous les paramètres sont définis dans `.env` — aucune modification du code n
 
 ## Auteur
 
-Said Choukri — [LinkedIn](https://linkedin.com/in/said-choukri) · [Portfolio](https://choukrisaid.github.io)
+Said Choukri — [LinkedIn](https://www.linkedin.com/in/choukrisaid/) · [Portfolio](https://github.com/ChoukriSaid)
