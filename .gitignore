@@ -1,0 +1,19 @@
+# NEVER commit these
+.env
+*.env
+
+# State & logs
+alerted_tokens.json
+bot.log
+*.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.Python
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
